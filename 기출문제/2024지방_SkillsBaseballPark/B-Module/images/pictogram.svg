@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <!-- 야구장 픽토그램: 조명탑 + 부채꼴 외야 + 다이아몬드 내야 -->
+  <g stroke="#14284b" stroke-width="4" stroke-linecap="round">
+    <path d="M22 86 V22 M198 86 V22"/>
+  </g>
+  <rect x="8" y="8" width="28" height="16" rx="3" fill="#14284b"/>
+  <rect x="184" y="8" width="28" height="16" rx="3" fill="#14284b"/>
+  <g fill="#f4b942">
+    <circle cx="16" cy="16" r="3.5"/><circle cx="28" cy="16" r="3.5"/>
+    <circle cx="192" cy="16" r="3.5"/><circle cx="204" cy="16" r="3.5"/>
+  </g>
+  <!-- 외야 -->
+  <path d="M110 190 L18 98 A130 130 0 0 1 202 98 Z" fill="#2a9d5c"/>
+  <path d="M110 190 L36 116 A105 105 0 0 1 184 116 Z" fill="#33b06b"/>
+  <!-- 내야 흙 -->
+  <path d="M110 188 L60 138 L110 88 L160 138 Z" fill="#e9a15b"/>
+  <!-- 내야 잔디 -->
+  <path d="M110 168 L80 138 L110 108 L140 138 Z" fill="#2a9d5c"/>
+  <!-- 파울 라인 -->
+  <path d="M110 190 L18 98 M110 190 L202 98" stroke="#fff" stroke-width="2.5"/>
+  <!-- 투수 마운드 -->
+  <circle cx="110" cy="138" r="7" fill="#e9a15b"/>
+  <!-- 베이스 -->
+  <g fill="#fff">
+    <rect x="104" y="83" width="12" height="12" transform="rotate(45 110 89)"/>
+    <rect x="55" y="132" width="12" height="12" transform="rotate(45 61 138)"/>
+    <rect x="153" y="132" width="12" height="12" transform="rotate(45 159 138)"/>
+    <path d="M104 178 H116 V184 L110 189 L104 184 Z"/>
+  </g>
+</svg>

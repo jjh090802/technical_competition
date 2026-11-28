@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 70" width="300" height="70">
+  <!-- 어두운 바탕(푸터)용 흰색 로고 -->
+  <path d="M6 5 H62 V40 L34 66 L6 40 Z" fill="#fff"/>
+  <circle cx="34" cy="31" r="18" fill="#14284b"/>
+  <!-- 야구공 실밥 -->
+  <path d="M22 17 C29.5 25 29.5 37 22 45" fill="none" stroke="#e63946" stroke-width="3" stroke-dasharray="3 2.4"/>
+  <path d="M46 17 C38.5 25 38.5 37 46 45" fill="none" stroke="#e63946" stroke-width="3" stroke-dasharray="3 2.4"/>
+  <!-- 홈플레이트 아래 빨간 선 -->
+  <path d="M16 46 L34 62 L52 46" fill="none" stroke="#e63946" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 로고 글자 -->
+  <text x="76" y="29" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="22" font-weight="800" font-style="italic" fill="#ff6b76" letter-spacing="1">skills</text>
+  <text x="75" y="58" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="27" font-weight="800" fill="#fff" letter-spacing="-0.5">baseball park</text>
+</svg>

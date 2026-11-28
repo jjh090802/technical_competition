@@ -1,0 +1,29 @@
+# ===== 사용자 친화적인 주소 (Apache mod_rewrite) =====
+# 주소에서 .php 를 빼고, /goods/3 같은 주소를 알맞은 PHP 파일로 넘긴다
+# 규칙은 위에서부터 차례로 검사한다 (php -S 로 연습할 때는 router.php 가 흉내)
+RewriteEngine On
+
+# inc 폴더(공통 PHP 조각)는 주소로 직접 열 수 없게 막는다
+# /inc/db.php 같은 주소 → 403 Forbidden ([F])
+RewriteRule ^inc/ - [F]
+
+# 실제로 있는 파일·폴더(css, images, js, setup.php ...)는 그대로 보여 준다
+# '-' 는 주소를 바꾸지 않는다는 뜻, [L] 은 여기서 규칙 검사를 끝낸다
+# 주소 / 도 폴더라서 여기서 끝나고, Apache 가 그 폴더의 index.php 를 연다
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# /goods/3 → 상세, /goods/3/buy → 결제
+# /goods/3 → goods_view.php?id=3 (숫자가 $_GET['id'] 로 들어간다)
+# [QSA] 는 원래 주소 뒤에 붙은 물음표 값도 함께 넘긴다
+RewriteRule ^goods/([0-9]+)$ goods_view.php?id=$1 [L,QSA]
+# /goods/3/buy → buy.php?id=3 (결제 페이지, $_GET['id'] 가 상품 번호)
+RewriteRule ^goods/([0-9]+)/buy$ buy.php?id=$1 [L,QSA]
+
+# /login → login.php 처럼 .php 를 빼고 연다
+# 영문 소문자로만 된 주소이고 같은 이름의 .php 파일이 있을 때만 바꾼다
+# (예: /information /statistics /reservation /goods /mypage /login /join
+#  /logout /captcha /idcheck)
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([a-z]+)$ $1.php [L]

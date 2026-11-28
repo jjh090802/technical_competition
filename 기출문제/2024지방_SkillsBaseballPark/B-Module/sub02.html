@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>statistics | skills baseball park</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 헤더 (현재 메뉴 statistics 에 on) -->
+<header class="header" id="header">
+    <div class="container">
+        <h1 class="logo"><a href="index.html"><img src="images/logo.png" alt="skills baseball park"></a></h1>
+        <nav class="nav">
+            <a href="sub01.html">information</a>
+            <a href="sub02.html" class="on">statistics</a>
+            <a href="sub03.html">reservation</a>
+            <a href="sub04.html">goods</a>
+        </nav>
+        <div class="util">
+            <a href="#">로그인</a>
+            <a href="#" class="strong">회원가입</a>
+        </div>
+    </div>
+</header>
+
+<!-- 서브 비주얼: 메뉴 아이콘 + 메뉴 이름 + 현재 위치 -->
+<section class="sub-visual sv-stat">
+    <div class="container">
+        <div class="sv-icon"><img src="images/ico-stat.svg" alt=""></div>
+        <div>
+            <h2>statistics</h2>
+            <p>skills baseball park 방문자 통계</p>
+        </div>
+        <div class="path"><span>HOME</span><span><strong>STATISTICS</strong></span></div>
+    </div>
+</section>
+
+<!-- 방문자 차트 영역: visitors.json 으로 막대 차트와 표를 그린다 (js/statistics.js) -->
+<section class="sub-sec">
+    <div class="container">
+        <div class="sec-head">
+            <span class="label">VISITORS</span>
+            <h2 class="tit">방문자 통계</h2>
+            <p>리그와 요일을 고르면 시간대별 방문자 수를 막대 차트와 표로 보여 줍니다.</p>
+        </div>
+        <div class="stat-box">
+            <!-- 조건 선택: 리그, 요일, 차트 방향 -->
+            <div class="filters">
+                <div class="f-row">
+                    <span class="f-tit">리그</span>
+                    <div class="seg" id="leagues">
+                        <button type="button" data-league="나이트리그" class="on">나이트리그</button>
+                        <button type="button" data-league="주말리그">주말리그</button>
+                        <button type="button" data-league="새벽리그">새벽리그</button>
+                    </div>
+                </div>
+                <div class="f-row">
+                    <span class="f-tit">요일</span>
+                    <div class="seg" id="days">
+                        <button type="button" data-day="월" class="on">월</button>
+                        <button type="button" data-day="화">화</button>
+                        <button type="button" data-day="수">수</button>
+                        <button type="button" data-day="목">목</button>
+                        <button type="button" data-day="금">금</button>
+                        <button type="button" data-day="토">토</button>
+                        <button type="button" data-day="일">일</button>
+                    </div>
+                </div>
+                <div class="f-row views" id="views">
+                    <button type="button" class="btn sm navy" data-view="v">세로로 보기</button>
+                    <button type="button" class="btn sm line" data-view="h">가로로 보기</button>
+                </div>
+            </div>
+            <h3 class="stat-tit" id="statTitle">나이트리그 · 월요일 시간대별 방문자 수</h3>
+            <div class="stat-body">
+                <!-- 막대 차트 -->
+                <div class="chart v" id="chart"></div>
+                <!-- 표: 열은 방문자 수, 행은 시간대 -->
+                <table class="table visit-table" id="visitTable"></table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 푸터 -->
+<footer class="footer">
+    <div class="container">
+        <img src="images/logo-white.png" alt="skills baseball park">
+        <div class="f-info">
+            <p><span>Call</span>142-3677 <span>Email</span>help@skillsbaseballpark.com</p>
+            <p><span>Address</span>(12345) 서울특별서 중구 중북로 71</p>
+            <p class="copy">Copyrightⓒ Skills baseball park. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/statistics.js"></script>
+</body>
+</html>

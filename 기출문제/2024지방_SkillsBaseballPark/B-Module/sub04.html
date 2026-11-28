@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>goods | skills baseball park</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 헤더 (현재 메뉴 goods 에 on) -->
+<header class="header" id="header">
+    <div class="container">
+        <h1 class="logo"><a href="index.html"><img src="images/logo.png" alt="skills baseball park"></a></h1>
+        <nav class="nav">
+            <a href="sub01.html">information</a>
+            <a href="sub02.html">statistics</a>
+            <a href="sub03.html">reservation</a>
+            <a href="sub04.html" class="on">goods</a>
+        </nav>
+        <div class="util">
+            <a href="#">로그인</a>
+            <a href="#" class="strong">회원가입</a>
+        </div>
+    </div>
+</header>
+
+<!-- 서브 비주얼: 메뉴 아이콘 + 메뉴 이름 + 현재 위치 -->
+<section class="sub-visual sv-goods">
+    <div class="container">
+        <div class="sv-icon"><img src="images/ico-goods.svg" alt=""></div>
+        <div>
+            <h2>goods</h2>
+            <p>skills baseball park 공식 굿즈</p>
+        </div>
+        <div class="path"><span>HOME</span><span><strong>GOODS</strong></span></div>
+    </div>
+</section>
+
+<!-- 페이지 안 이동 탭 -->
+<nav class="sub-tabs">
+    <div class="container">
+        <a href="#sales">GOODS 판매량</a>
+        <a href="#suggest">GOODS 수정제안</a>
+    </div>
+</nav>
+
+<!-- GOODS 판매량: goods.json + goods 폴더 (js/goods.js) -->
+<section class="sub-sec" id="sales">
+    <div class="container">
+        <div class="sec-head">
+            <span class="label">BEST SELLER</span>
+            <h2 class="tit">GOODS 판매량</h2>
+            <p>판매량 1~3위 상품에는 BEST 표시가 붙습니다.</p>
+        </div>
+        <!-- 정렬 그룹 + 목록상자 -->
+        <div class="goods-bar">
+            <div class="seg" id="sorts">
+                <button type="button" data-key="price" data-dir="asc">가격 낮은순 ▲</button>
+                <button type="button" data-key="price" data-dir="desc">가격 높은순 ▼</button>
+                <button type="button" data-key="sale" data-dir="asc">판매량 낮은순 ▲</button>
+                <button type="button" data-key="sale" data-dir="desc" class="on">판매량 높은순 ▼</button>
+            </div>
+            <select class="ipt" id="group" title="분류 선택"></select>
+        </div>
+        <!-- 상품정보 리스트 -->
+        <ul class="sale-list" id="saleList"></ul>
+    </div>
+</section>
+
+<!-- GOODS 수정제안: 사진을 올리고 글상자를 넣어 다운로드 -->
+<section class="sub-sec gray" id="suggest">
+    <div class="container">
+        <div class="sec-head">
+            <span class="label">SUGGESTION</span>
+            <h2 class="tit">GOODS 수정제안</h2>
+            <p>사진을 올리고 원하는 문구를 넣어 새 굿즈 디자인을 제안해 주세요.</p>
+        </div>
+        <div class="editor">
+            <div class="tools">
+                <button type="button" class="btn sm" id="btnAdd">추가</button>
+                <button type="button" class="btn sm navy" id="btnText">글상자</button>
+                <button type="button" class="btn sm navy" id="btnMove">글상자 이동 및 회전</button>
+                <button type="button" class="btn sm line" id="btnReset">원래대로</button>
+                <button type="button" class="btn sm line" id="btnDelete">삭제</button>
+                <button type="button" class="btn sm" id="btnDown">다운로드</button>
+                <input type="file" id="file" accept="image/*" hidden>
+            </div>
+            <div class="text-row" id="textRow" hidden>
+                <label class="form-label" for="textValue">글상자 내용</label>
+                <input class="ipt" id="textValue" type="text" placeholder="이미지에 넣을 글자를 입력하세요">
+            </div>
+            <!-- 편집영역 -->
+            <div class="stage">
+                <canvas id="canvas" width="800" height="500"></canvas>
+                <p class="stage-empty" id="empty">추가 버튼을 눌러 사진을 올려 주세요.</p>
+            </div>
+            <p class="tip">글상자 이동 및 회전 버튼을 누른 뒤 마우스로 끌거나 방향키로 옮기고, Ctrl + → 를 누르면 시계 방향으로 90도씩 회전합니다.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 푸터 -->
+<footer class="footer">
+    <div class="container">
+        <img src="images/logo-white.png" alt="skills baseball park">
+        <div class="f-info">
+            <p><span>Call</span>142-3677 <span>Email</span>help@skillsbaseballpark.com</p>
+            <p><span>Address</span>(12345) 서울특별서 중구 중북로 71</p>
+            <p class="copy">Copyrightⓒ Skills baseball park. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/goods.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>STYLE GUIDE | skills baseball park</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 스타일가이드 문서에서만 쓰는 배치 (색과 글자, 버튼은 css/style.css 를 그대로 쓴다) */
+        body { padding: 0; background: var(--bg); }
+        .sg-top { padding: 70px 0 60px; background: var(--navy); color: #fff; }
+        .sg-top h1 { font-size: 54px; font-weight: 800; letter-spacing: 2px; }
+        .sg-top p { color: rgba(255, 255, 255, .7); font-size: 18px; }
+        .sg { margin-top: 40px; padding: 50px; border-radius: 28px; background: #fff; }
+        .sg > h2 { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; font-size: 28px; font-weight: 800; color: var(--navy); }
+        .sg > h2 b { width: 44px; height: 44px; border-radius: 14px; background: var(--red); color: #fff; font-size: 18px; line-height: 44px; text-align: center; }
+        .sg h3 { margin: 30px 0 14px; font-size: 18px; font-weight: 800; color: var(--navy); }
+        .row { display: flex; gap: 30px; align-items: flex-start; }
+        /* 로고 */
+        .logo-box { flex: 1; display: flex; justify-content: center; align-items: center; height: 220px; border-radius: 20px; background: var(--bg); }
+        .logo-box.dark { background: var(--navy-d); }
+        .logo-box img { width: 300px; }
+        .space { position: relative; padding: 24px; border: 2px dashed var(--red); }
+        .space::before, .space::after { position: absolute; font-size: 13px; font-weight: 800; color: var(--red); }
+        .space::before { content: "x"; left: 8px; top: 50%; margin-top: -10px; }
+        .space::after { content: "x"; top: 2px; left: 50%; }
+        .spec { width: 100%; font-size: 15px; }
+        .spec th, .spec td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+        .spec th { width: 170px; color: var(--navy); }
+        .sw-inline { display: inline-block; width: 14px; height: 14px; margin-right: 6px; border-radius: 4px; vertical-align: -2px; }
+        /* 컬러 팔레트 */
+        .palette { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+        .palette li { border: 1px solid var(--line); border-radius: 20px; overflow: hidden; font-size: 14px; }
+        .palette .sw { height: 120px; }
+        .palette .txt { padding: 16px 18px; }
+        .palette strong { display: block; margin-bottom: 6px; font-size: 16px; color: var(--navy); }
+        .palette em { display: block; font-style: normal; color: var(--gray); }
+        /* 타이포그래피 */
+        .type-row { display: flex; align-items: baseline; gap: 30px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+        .type-row .meta { flex: none; width: 260px; font-size: 14px; color: var(--gray); }
+        .type-row .meta b { display: block; font-size: 16px; color: var(--navy); }
+        /* UI 요소 */
+        .ui-col { flex: 1; }
+        .ui-col > * + * { margin-top: 14px; }
+        .btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+        .demo-tabs { display: flex; gap: 10px; }
+        .demo-tabs span { padding: 10px 24px; border: 1px solid var(--line); border-radius: 24px; font-weight: 700; color: var(--gray); }
+        .demo-tabs .on { background: var(--navy); border-color: var(--navy); color: #fff; }
+        .demo-acc { padding: 18px 22px; border-radius: 14px; background: var(--red); color: #fff; font-weight: 800; }
+        .demo-acc.off { background: var(--navy); }
+        .demo-days { display: flex; gap: 8px; }
+        .demo-days span { position: relative; width: 90px; height: 78px; padding: 8px 12px; border-radius: 14px; background: var(--bg); font-weight: 700; }
+        .demo-days .g { background: #e8f6ee; }
+        .demo-days .t { background: var(--navy); color: #fff; }
+        .demo-days i { position: absolute; left: 12px; bottom: 8px; font-size: 11px; font-style: normal; }
+    </style>
+</head>
+<body>
+
+<!-- 스타일가이드 제목 -->
+<header class="sg-top">
+    <div class="container">
+        <img src="images/logo-white.png" alt="skills baseball park" style="width:260px">
+        <h1>STYLE GUIDE</h1>
+        <p>skills baseball park 웹사이트의 로고, 색상, 글자, UI 요소를 한 곳에 정리했습니다.</p>
+    </div>
+</header>
+
+<main class="container" style="padding-bottom:80px">
+
+    <!-- 1. 로고타입 가이드라인 -->
+    <section class="sg">
+        <h2><b>01</b>Logotype Guideline</h2>
+        <div class="row">
+            <div class="logo-box"><div class="space"><img src="images/logo.png" alt="기본 로고"></div></div>
+            <div class="logo-box dark"><img src="images/logo-white.png" alt="어두운 바탕용 로고"></div>
+        </div>
+        <div class="row" style="margin-top:20px">
+            <table class="spec">
+                <tr><th>심벌</th><td>홈플레이트(오각형) 안에 야구공을 넣어 야구장을 상징한다. 아래 빨간 선은 홈플레이트 모서리.</td></tr>
+                <tr><th>색상</th><td><span class="sw-inline" style="background:#14284b"></span>심벌·baseball park #14284B &nbsp; <span class="sw-inline" style="background:#e63946"></span>실밥·skills #E63946 &nbsp; 어두운 바탕에서는 흰색 로고</td></tr>
+                <tr><th>타입 페이스</th><td>skills : 맑은 고딕 Bold Italic 22pt &nbsp;/&nbsp; baseball park : 맑은 고딕 Bold 27pt (자간 -0.5)</td></tr>
+                <tr><th>사이즈</th><td>헤더 240 × 56px, 푸터 220 × 51px, 최소 너비 160px (원본 300 × 70)</td></tr>
+                <tr><th>패딩 (여백)</th><td>x = 로고 높이의 1/3 (헤더 기준 약 20px). 로고 둘레에 x 만큼 비워 두고 다른 요소를 넣지 않는다.</td></tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- 2. 컬러 팔레트 -->
+    <section class="sg">
+        <h2><b>02</b>Color Palette</h2>
+        <ul class="palette">
+            <li><div class="sw" style="background:#14284b"></div><div class="txt"><strong>Primary · Navy</strong><em>HEX #14284B</em><em>RGB 20, 40, 75</em><em>CMYK 73, 47, 0, 71</em></div></li>
+            <li><div class="sw" style="background:#e63946"></div><div class="txt"><strong>Secondary · Red</strong><em>HEX #E63946</em><em>RGB 230, 57, 70</em><em>CMYK 0, 75, 70, 10</em></div></li>
+            <li><div class="sw" style="background:#2a9d5c"></div><div class="txt"><strong>Accent · Green</strong><em>HEX #2A9D5C</em><em>RGB 42, 157, 92</em><em>CMYK 73, 0, 41, 38</em></div></li>
+            <li><div class="sw" style="background:#f4b942"></div><div class="txt"><strong>Point · Gold</strong><em>HEX #F4B942</em><em>RGB 244, 185, 66</em><em>CMYK 0, 24, 73, 4</em></div></li>
+            <li><div class="sw" style="background:#0c1a33"></div><div class="txt"><strong>Navy Dark</strong><em>HEX #0C1A33</em><em>RGB 12, 26, 51</em><em>CMYK 76, 49, 0, 80</em></div></li>
+            <li><div class="sw" style="background:#1e2633"></div><div class="txt"><strong>Text</strong><em>HEX #1E2633</em><em>RGB 30, 38, 51</em><em>CMYK 41, 25, 0, 80</em></div></li>
+            <li><div class="sw" style="background:#6b7385"></div><div class="txt"><strong>Gray</strong><em>HEX #6B7385</em><em>RGB 107, 115, 133</em><em>CMYK 20, 14, 0, 48</em></div></li>
+            <li><div class="sw" style="background:#e3e7ee"></div><div class="txt"><strong>Line</strong><em>HEX #E3E7EE</em><em>RGB 227, 231, 238</em><em>CMYK 5, 3, 0, 7</em></div></li>
+            <li><div class="sw" style="background:#f4f6fa"></div><div class="txt"><strong>Background</strong><em>HEX #F4F6FA</em><em>RGB 244, 246, 250</em><em>CMYK 2, 2, 0, 2</em></div></li>
+            <li><div class="sw" style="background:#fff"></div><div class="txt"><strong>White</strong><em>HEX #FFFFFF</em><em>RGB 255, 255, 255</em><em>CMYK 0, 0, 0, 0</em></div></li>
+        </ul>
+    </section>
+
+    <!-- 3. 타이포그래피 -->
+    <section class="sg">
+        <h2><b>03</b>Typography</h2>
+        <p style="font-size:17px">글꼴 : <b>맑은 고딕 (Malgun Gothic)</b> &nbsp;·&nbsp; 대체 글꼴 : Apple SD Gothic Neo, sans-serif</p>
+        <div class="type-row"><div class="meta"><b>Display</b>비주얼 메인 텍스트 · 54px · ExtraBold · 행간 1.25</div><div style="font-size:54px;font-weight:800;line-height:1.25;color:var(--navy)">No limits amazing!</div></div>
+        <div class="type-row"><div class="meta"><b>Visual Sub</b>비주얼 서브 텍스트 · 22px · Regular</div><div style="font-size:22px">스킬스 베이스볼 파크에 오신것을 환영합니다.</div></div>
+        <div class="type-row"><div class="meta"><b>H2 Section</b>섹션 제목 · 40px · ExtraBold</div><div class="tit" style="margin:0">경기 일정</div></div>
+        <div class="type-row"><div class="meta"><b>H3 Title</b>소제목 · 24px · ExtraBold</div><div class="sub-tit" style="margin:0">주요 부문 TOP5</div></div>
+        <div class="type-row"><div class="meta"><b>Label</b>영문 라벨 · 14px · ExtraBold · 자간 3px</div><div class="label">GAME SCHEDULE</div></div>
+        <div class="type-row"><div class="meta"><b>Body</b>본문 · 17px · Regular · 행간 1.9</div><div style="font-size:17px;line-height:1.9;color:#4b5363">야구를 사랑하며 즐기는 생활체육인들이 모이는 곳</div></div>
+        <div class="type-row"><div class="meta"><b>Caption</b>보조 글 · 14px · Regular</div><div style="font-size:14px;color:var(--gray)">Copyrightⓒ Skills baseball park. All rights reserved.</div></div>
+    </section>
+
+    <!-- 4. UI 요소 -->
+    <section class="sg">
+        <h2><b>04</b>UI Elements</h2>
+        <div class="row">
+            <div class="ui-col">
+                <h3>Buttons</h3>
+                <div class="btn-row">
+                    <span class="btn">기본 버튼</span>
+                    <span class="btn navy">남색 버튼</span>
+                    <span class="btn line">선 버튼</span>
+                    <span class="btn sm">작은 버튼</span>
+                    <span class="btn off">비활성</span>
+                </div>
+                <h3>Inputs</h3>
+                <label class="form-label" for="sg-id">아이디</label>
+                <input class="ipt" id="sg-id" type="text" placeholder="영문과 숫자를 섞어 입력">
+                <select class="ipt"><option>나이트리그</option><option>주말리그</option><option>새벽리그</option></select>
+                <input class="ipt err" type="text" value="홍길동1">
+                <p class="help err">이름은 한글로 입력해주세요.</p>
+            </div>
+            <div class="ui-col">
+                <h3>Labels</h3>
+                <div class="btn-row">
+                    <span class="chip green">GAME</span>
+                    <span class="chip">NO GAME</span>
+                    <span class="chip red">TODAY</span>
+                    <span class="chip red">LIVE</span>
+                    <span class="chip gold">LEAD</span>
+                    <span class="chip gold">BEST</span>
+                    <span class="chip navy">HOT</span>
+                </div>
+                <h3>Components</h3>
+                <div class="demo-tabs"><span class="on">나이트리그</span><span>주말리그</span><span>새벽리그</span></div>
+                <div class="demo-acc">타율 (펼친 아코디언)</div>
+                <div class="demo-acc off">홈런 (닫힌 아코디언)</div>
+                <div class="demo-days"><span class="g">3<i class="chip green">GAME</i></span><span>4<i>NO GAME</i></span><span class="t">2<i class="chip green">GAME</i></span></div>
+            </div>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>

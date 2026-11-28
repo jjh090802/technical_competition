@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- goods 메뉴 아이콘: 쇼핑백 + 야구공 -->
+  <path d="M10 20 H54 L50 60 H14 Z"/>
+  <path d="M22 20 V14 A10 10 0 0 1 42 14 V20"/>
+  <circle cx="32" cy="40" r="10"/>
+  <path d="M26 33 C29 37 29 43 26 47 M38 33 C35 37 35 43 38 47"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- reservation 메뉴 아이콘: 달력 + 체크 -->
+  <rect x="6" y="10" width="52" height="48" rx="6"/>
+  <path d="M6 24 H58 M20 4 V16 M44 4 V16"/>
+  <path d="M22 40 L29 47 L43 33"/>
+</svg>

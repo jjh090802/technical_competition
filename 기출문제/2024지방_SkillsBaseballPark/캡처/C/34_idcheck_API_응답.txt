@@ -1,0 +1,10 @@
+회원가입 모달의 [중복확인] 버튼이 fetch 로 부르는 /idcheck 의 응답 (JSON)
+
+POST /idcheck  id=minsu88
+{"ok":false,"message":"사용 중인 ID입니다."}
+
+POST /idcheck  id=newfan2026
+{"ok":true,"message":"사용 가능한 ID입니다."}
+
+POST /idcheck  id=abc
+{"ok":false,"message":"ID는 영문과 숫자를 조합하여 4~20자로 입력해주세요."}
