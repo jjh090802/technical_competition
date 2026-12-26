@@ -1,0 +1,441 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contain{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* 글꼴: 본문은 Noto Sans KR, 제목은 Black Han Sans */
+body, button{
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+h1, h2{
+    font-family: "Black Han Sans", sans-serif;
+    font-weight: normal;
+}
+
+/* header */
+header{
+    width: 100%;
+    height: 85px;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.header-center{
+    display: flex;
+    align-items: center;
+    justify-content: space-between                              ;
+}
+
+header > .contain{
+    justify-content: space-between;
+}
+
+.header-left{
+    display: flex;
+    gap: 20px;
+}
+
+.menu{
+    display: flex;
+    gap: 30px;
+}
+
+.menu > :first-child {
+    color: rgb(0, 95, 0);
+}
+
+.menu > a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.auth > a{
+    color: #1f1f1f;
+    text-decoration: none;
+    font-size: 14px;
+
+}
+
+.lange{
+    height: 37px;
+    border-radius: 24px;
+    border: 1px solid #000;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.lange > span{
+    font-size: 14px;
+    color: #4e4e4e;
+    padding: 10px 12px;
+}
+
+.lange > :first-child{
+    background-color: #000;
+    color: white;
+}
+
+/* main */
+main{
+    padding-top: 85px;
+}
+
+/* 슬라이드 */
+.slide{
+    height: 565px;
+    background-color: #0D5C3A;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.slide-text > h1{
+    font-size: 64px;
+}
+.slide-text{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.slide-text > div > button{
+    color: white;
+    background-color: #0D5C3A;
+    border: 2px solid white;
+    border-radius: 36px;
+    padding: 14px 26px;
+    font-weight: bold;
+}
+
+.slide-text > div > :first-child {
+    background-color: #F6C431;
+    border: 2px solid #F6C431;
+    color: black;
+}
+
+.page{
+    display: flex;
+    align-items: center;
+    justify-content: space-between  ;
+    gap: 70px;
+}
+
+/* 추천 */
+
+.recommend{
+    width: 100%;
+    height: 950px;
+}
+
+.recommend-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+.recommend-title > button{
+    border: 2px solid #0D5C3A;
+    color: #0D5C3A;
+    background-color: white;
+    width: 100px;
+    height: 50px;
+    font-weight: bold;
+    border-radius: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+
+.recommend-img {
+    display: flex;
+    gap: 20px;
+}
+
+.bread-box{
+    border: 3px solid #000;
+    max-height: 623px;
+    width: 622px;
+}
+
+.bread-box > img{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.sungsimdang{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.bread-box > .sungsimdang{
+    border-top: 3px solid #000;
+}
+
+
+.sungsimdangs{
+    display: flex;
+    gap: 20px;
+    border: 3px solid #000;
+    flex: 1;
+}
+
+.bread-box{
+    border-top: 3px solid #000;
+}
+
+.bread-box1{
+    display: flex;
+    width: 100%;
+}
+
+.bread-box1 > img{
+    object-fit: cover;
+}
+
+.recommend-second-img{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+} 
+
+.tag{
+    background-color: #EEF3EC;
+    padding: 5px 12px;
+    border-radius: 30px;
+}
+
+.text-boxs{
+    margin-top: 50px;
+    color: green;
+    font-weight: bold;
+}
+
+.text-box{
+    color: green;
+    font-weight: bold;
+}
+
+.sungsimdangs > .bread-box1 > .sungsimdang {
+    border-left: 3px solid #000;
+}
+
+/* 추천 빵 */
+.bread{
+    width: 100%;
+    background-color: #0D5C3A;
+    color: white;
+    padding: 96px 0 98px;
+}
+
+.bread-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 44px;
+}
+
+.bread-title h1,
+.notice-title > h1{
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.bread-title span{
+    font-size: 17px;
+}
+
+.bread-title > button{
+    background-color: #F6C431;
+    border: none;
+    color: #14231B;
+    border-radius: 36px;
+    padding: 13px 22px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* 빵 4개를 같은 너비로 나란히 */
+.bread-list{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.bread-list > li{
+    flex: 1;
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+    padding-top: 25px;
+}
+
+/* 동그란 빵 사진 */
+.bread-list img{
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+/* 마우스를 올리면 사진이 살짝 커짐 */
+.bread-list > li:hover img{
+    transform: scale(1.1);
+}
+
+.bread-list h2{
+    font-size: 24px;
+    line-height: 1.2;
+    margin: 25px 0 12px;
+}
+
+.bread-list span{
+    display: block;
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* 공지사항 */
+.notice{
+    width: 100%;
+    background-color: #EEF3EC;
+    color: #14231B;
+    padding: 93px 0 96px;
+}
+
+.notice-box{
+    display: flex;
+    gap: 64px;
+}
+
+.notice-title{
+    width: 320px;
+}
+
+.notice-title > span{
+    display: block;
+    font-size: 17px;
+    color: #4A5A50;
+    margin-bottom: 28px;
+}
+
+.notice-title > a{
+    font-size: 16px;
+    font-weight: bold;
+    color: #0D5C3A;
+    text-decoration: none;
+}
+
+/* 제목을 뺀 나머지 너비를 전부 차지 */
+.notice-list{
+    flex: 1;
+    list-style: none;
+    border-top: 2px solid #14231B;
+}
+
+.notice-list > li{
+    border-bottom: 1px solid #CBD5CC;
+}
+
+.notice-list a{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    height: 69px;
+    padding: 0 4px;
+    color: #14231B;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+/* 마우스를 올리면 배경색이 바뀜 */
+.notice-list a:hover{
+    background-color: white;
+}
+
+.new{
+    background-color: #14231B;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 30px;
+}
+
+.notice-text{
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* 날짜를 오른쪽 끝으로 밀기 */
+.notice-date{
+    margin-left: auto;
+    font-size: 15px;
+    color: #4A5A50;
+}
+
+/* footer */
+footer{
+    width: 100%;
+    background-color: #0A4A2E;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-box{
+    display: flex;
+    
+}
+
+.yellow{
+    color: #D0AA30;
+    margin-left: 20px;
+}
+
+.footer-text > span {
+    font-weight: bold;
+    color: white;
+}
+
+.footer-text > p {
+    color: #CAE6DA;
+}
