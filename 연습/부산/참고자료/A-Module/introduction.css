@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contain{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* header */
+header{
+    width: 100%;
+    height: 85px;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.header-center{
+    display: flex;
+    align-items: center;
+    justify-content: space-between                              ;
+}
+
+header > .contain{
+    justify-content: space-between;
+}
+
+.header-left{
+    display: flex;
+    gap: 20px;
+}
+
+.menu{
+    display: flex;
+    gap: 30px;
+}
+
+.menu > :first-child {
+    color: rgb(0, 95, 0);
+}
+
+.menu > a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.auth > a{
+    color: #1f1f1f;
+    text-decoration: none;
+    font-size: 14px;
+
+}
+
+.lange{
+    height: 37px;
+    border-radius: 24px;
+    border: 1px solid #000;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.lange > span{
+    font-size: 14px;
+    color: #4e4e4e;
+    padding: 10px 12px;
+}
+
+.lange > :first-child{
+    background-color: #000;
+    color: white;
+}
+
+footer{
+    width: 100%;
+    background-color: #0A4A2E;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-box{
+    display: flex;
+    
+}
+
+.yellow{
+    color: #D0AA30;
+    margin-left: 20px;
+}
+
+.footer-text > span {
+    font-weight: bold;
+    color: white;
+}
+
+.footer-text > p {
+    color: #CAE6DA;
+}
+
+main{
+    padding-top: 85px;
+}
+
+.introduction{
+    background-color: #0D5C3A;
+    width: 100%;
+    height: 377px;
+    display: flex;
+    align-items: center;
+
+}
+
+.introduction-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.introduction-button{
+    border: 1px solid white;
+    width: 230px;
+    overflow: hidden;
+    border-radius: 36px;
+    display: inline-flex;
+
+}
+
+.introduction-button > button {
+    color: white;
+    background-color: #0D5C3A;
+    padding: 10px 25px;
+    font-weight: bold;
+    border: none;
+}
+
+.introduction-button > :first-child{
+    background-color: #F6C431;
+    color: black;
+
+}
+
+/* 클래스 main */
+.main{
+    width: 100%;
+    height: 632px;
+    display: flex;
+    align-items: center;
+}
+
+.main > .contain{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main > .contain > img{
+    width: 590px;
+    height: 440px;
+}
+
+/* face */
+
+.face{
+    background-color: #EEF3EC;
+    width: 100%;
+    height: 630px;
+    display: flex;
+    align-items: center;
+}
+
+.face-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.face-box > h1{
+    font-weight: bold;
+}
+
+.face-boxs{
+    display: flex;
+    justify-content: space-between;
+}
+
+.science {
+    border: 2px solid black;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 32px 30px 34px;
+    width: 384px;
+}
+
+/* 길찾기 */
+
+.road{
+    height: 824px;
+    display: flex;
+    align-items: center;
+}
+
+.road-box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.road-title-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-box{
+    display: flex;
+}
+
+.pickup{
+    margin-top: 30px;
+    background-color: #0A4A2E;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 36px;
+    align-items: center;
+}
+
+.pickup-button {
+    display: flex;
+    gap: 10px;
+}
+
+.pickup-button > button{
+    padding: 12px 24px;
+    border-radius: 36px;
+    border: 2px solid white;
+    background-color: #0A4A2E;
+    color: white;
+    font-weight: bold;
+}
+
+.pickup-button :first-child{
+    border: 1px solid #F6C431;
+    background-color: #F6C431;
+    font-weight: bold;
+    color: black;
+}
