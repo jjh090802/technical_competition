@@ -121,3 +121,108 @@ footer{
 main{
     padding-top: 85px;
 }
+
+.mainface
+
+.introduction-button{
+    border: 1px solid white;
+    width: 230px;
+    overflow: hidden;
+    border-radius: 36px;
+    display: inline-flex;
+
+}
+
+.introduction-button > button {
+    color: white;
+    background-color: #0D5C3A;
+    padding: 10px 25px;
+    font-weight: bold;
+    border: none;
+}
+
+.introduction-button > :first-child{
+    background-color: #F6C431;
+    color: black;
+}
+
+.mainface{
+    background-color: #0D5C3A;
+    width: 100%;
+    height: 345px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.mainface > .contain{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+}
+
+.bakery-boxs{
+    display: flex;
+    border: 3px solid #000;
+}
+
+.explanation{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.explanation > ul {
+    list-style: none;
+}
+
+.tag-box{
+    display: flex;
+    gap: 10px;
+}
+
+.tag-box > span {
+    background-color: #EEF3EC;
+    padding: 5px 10px;
+    border-radius: 24px;
+}
+
+.explanation > ul {
+    display: flex;
+    gap: 10px;
+}
+
+.explanation > ul :first-child {
+    font-weight: bold;
+
+}
+
+.explanation-button > button{
+    padding: 8px 12px;
+    border: 3px solid #0D5C3A;
+    border-radius: 30px;
+    color: #0D5C3A;
+}
+
+.explanation-button > :first-child{
+    background-color: #0D5C3A;
+    color: white;
+    font-weight: bold;
+}
+
+.bakery > .contain{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 0px;
+}
+
+.bakery-boxs > img {
+    width: 500px;
+    height: 500px;
+    flex-shrink: 0;
+    object-fit: cover;
+
+}
